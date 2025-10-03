@@ -1,0 +1,16 @@
+[project]
+name = "ai-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ddgs>=9.6.0",
+    "google-genai>=1.41.0",
+    "langchain",
+    "langchain-community>=0.3.30",
+    "langchain-google-genai>=2.1.12",
+    "langchain-openai>=0.3.34",
+    "langgraph",
+    "python-dotenv",
+]
