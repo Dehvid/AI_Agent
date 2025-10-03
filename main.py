@@ -44,7 +44,7 @@ agent = initialize_agent(
 
 
 def chat():
-    print("🤖 Gemini Chat Agent (type 'exit' to quit)\n")
+    print("Chat Agent (type 'exit' to quit)\n")
     while True:
         user_input = input("You: ")
         if user_input.lower() in ["exit", "quit"]:
